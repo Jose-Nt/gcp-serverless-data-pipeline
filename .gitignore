@@ -2,4 +2,3 @@ src/config/.env
 **/__pycache__/
 .env
 *.env
-notes.txt
