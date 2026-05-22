@@ -1,0 +1,4 @@
+docker build -t etl_docker .
+docker run -p 5000:5000 etl_docker
+
+curl http://127.0.0.1:5000/run_etl?token=8734jkd0u2uwscsru4

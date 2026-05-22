@@ -21,7 +21,7 @@ def run_etl():
         logging.error(traceback.format_exc())
         return jsonify({
             "status": "error",
-            "message": str(e)
+            "message": f"Error during execution of bronze layer of ETL data pipeline: {str(e)}"
         }), 500
     
     try:
@@ -31,7 +31,7 @@ def run_etl():
         logging.error(traceback.format_exc())
         return jsonify({
             "status": "error",
-            "message": str(e)
+            "message": f"Error during execution of silver layer of ETL data pipeline: {str(e)}"
         }), 500
     
     try:
@@ -41,7 +41,7 @@ def run_etl():
         logging.error(traceback.format_exc())
         return jsonify({
             "status": "error",
-            "message": str(e)
+            "message": f"Error during execution of gold layer of ETL data pipeline: {str(e)}"
         }), 500
     
     return jsonify({
